@@ -16,6 +16,9 @@
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 32px; }
   body { margin: 0; background: var(--ground); color: var(--ink); font: 400 18px/1.75 Messiri, Georgia, serif; -webkit-font-smoothing: antialiased; }
+  /* film grain over everything, so the plain ground matches the grainy header picture */
+  body::after { content: ""; position: fixed; inset: 0; z-index: 10; pointer-events: none; background: url(assets/grain.png) repeat; background-size: 128px; }
+  body { background-image: radial-gradient(ellipse at 50% 0%, rgba(92, 201, 160, .06), transparent 60%); }
   a { color: var(--mint); text-decoration-thickness: 1px; text-underline-offset: 4px; }
   .wrap { max-width: 1040px; margin: 0 auto; padding: 0 28px; }
 
